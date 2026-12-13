@@ -51,6 +51,8 @@ source/*
 .cursor/*
 docs/*
 !docs/ARCHITECTURE.md
+!docs/screenshot.png
+!docs/screenshot-usage.png
 test/*
 open-sse/test/*
 RM.vn.md
