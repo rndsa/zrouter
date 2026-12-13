@@ -45,6 +45,33 @@
 
 ---
 
+## ⚖️ ZRouter vs 9Router
+
+ZRouter started from **9Router v0.5.128** (later merged with upstream **v0.5.131**) and keeps its MIT-licensed foundation: RTK token saver, auto-fallback combos, format translation, quota tracking, and the 40+ provider catalog all come from upstream. What ZRouter adds on top is a sharing and management layer upstream does not have:
+
+| Feature | 9Router v0.5.131 | ZRouter 1.0.0 |
+|---|---|---|
+| Core routing, RTK, combos, providers | ✅ | ✅ inherited from upstream |
+| API key sharing (handoff links) | ❌ | ✅ share links with recipient tracking |
+| Shared pool key + pool token quota | ❌ | ✅ one key for all recipients, editable max tokens, reset |
+| Per-key limits (hourly/daily/RPM/concurrency/expiry) | ❌ | ✅ enforced at admission |
+| Private keys that cannot be shared | ❌ | ✅ no share button, link creation blocked |
+| System prompt injection (global / per-model / per-key + aliases) | ❌ | ✅ layered merge order, alias-only rules |
+| Manual Market (owner-only packages & buyer keys) | ❌ | ✅ packages, quota, pause/revoke, sales summary |
+| Share domain (router domain or separate domain) | ❌ | ✅ two explicit modes, dashboard hidden on share host |
+| SubQ & Nous providers built in | ❌ | ✅ Savant 4M ctx, Nous catalog |
+| Real context length per model | ⚠️ generic estimates | ✅ authoritative figures, no invented numbers |
+| Usage for providers reporting 0/0 | ❌ requests lost | ✅ estimated incl. tool-call arguments, quota still drains |
+| Usage timezone | server local time | ✅ Asia/Jakarta day boundaries, rollups, logs |
+| UI | upstream theme | glassmorphism, anime background, accent-following logo/background, dark locked |
+| Language | English-first | full Indonesian UI (i18n retained) |
+| Branding / CLI | 9Router | ZRouter everywhere, incl. CLI; old configs still readable |
+| Google OAuth credentials | embedded in source | read from environment variables |
+
+In short: 9Router is the router; ZRouter is that router plus key sharing with pool quotas, per-key governance, prompt control, and a manual selling desk — built for running one gateway for yourself and the people you share it with.
+
+---
+
 ## 🔄 How It Works
 
 ```
