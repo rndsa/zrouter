@@ -13,6 +13,8 @@ Connect Claude Code, Codex, Cursor, Cline, Copilot and other AI tools to 40+ pro
 
 <sub>API Berbagi: one shared pool key, editable token quota, recipient tracking. Example data.</sub>
 
+**English · [Bahasa Indonesia](./i18n/README.id-ID.md)**
+
 </div>
 
 > ZRouter is built on the MIT-licensed [9Router](https://github.com/decolua/9router) by decolua (started from v0.5.128, merged with upstream v0.5.131), with a sharing, governance, and selling layer added on top. See [ZRouter vs 9Router](#-zrouter-vs-9router) below.
