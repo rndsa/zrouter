@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 218 64">
+  <rect width="64" height="64" rx="15" fill="#131318"/>
+  <path d="M21 19 H43 L21 45 H43" fill="none" stroke="#F04438" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="43" cy="19" r="5.4" fill="#FFFFFF" stroke="#F04438" stroke-width="2.6"/>
+  <circle cx="21" cy="45" r="5.4" fill="#FFFFFF" stroke="#F04438" stroke-width="2.6"/>
+  <text x="78" y="43" font-family="Inter, system-ui, -apple-system, 'Segoe UI', sans-serif" font-size="33" font-weight="700" letter-spacing="-0.5" fill="#F5F5F4">ZRouter</text>
+</svg>
